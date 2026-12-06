@@ -1,0 +1,29 @@
+{
+  "noticias": [
+    {
+      "titulo": "Inscripciones abiertas para el ingreso de enero de 2027",
+      "fecha": "2026-11-20",
+      "texto": "Está abierta la inscripción sin costo en todas las licenciaturas. Pregunta por las modalidades presencial, en línea y sabatina.",
+      "imagen": "img/noticias/flyer-inscripcion.jpg",
+      "publicada": true
+    },
+    {
+      "titulo": "Aviso de ejemplo 2",
+      "fecha": "2026-11-15",
+      "texto": "Este es un aviso de ejemplo sin imagen: se muestra el escudo. Edítalo o elimínalo desde el panel de administración.",
+      "publicada": true
+    },
+    {
+      "titulo": "Aviso de ejemplo 3",
+      "fecha": "2026-11-10",
+      "texto": "Los avisos pueden informar fechas de examen, eventos, becas o cambios de horario.",
+      "publicada": true
+    },
+    {
+      "titulo": "Aviso de ejemplo 4",
+      "fecha": "2026-11-05",
+      "texto": "Solo se muestran 3 a la vez; el carrusel va rotando entre los más recientes.",
+      "publicada": true
+    }
+  ]
+}
