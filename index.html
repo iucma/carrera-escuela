@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<!-- ============================================================
+  IUCMA Plantel Cintalapa — Página principal
+  Cada bloque está comentado con: QUÉ ES y CÓMO EDITARLO.
+  ============================================================ -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO: título y descripción que aparecen en Google -->
+  <title>IUCMA Cintalapa | Instituto Universitario del Centro México Americano</title>
+  <meta name="description" content="IUCMA plantel Cintalapa, Chiapas: licenciaturas en Enfermería, Pedagogía, Psicología, Derecho, Ingenierías y más.">
+
+  <!-- Ícono de la pestaña del navegador -->
+  <link rel="icon" href="img/favicon.png" type="image/png">
+
+  <!-- Tipografías de Google Fonts (Fraunces = títulos, Public Sans = texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== ENCABEZADO / MENÚ ==========
+       Para agregar un enlace al menú: copia un <a> dentro de <nav>.
+       El valor de href debe coincidir con el id de una sección (ej. #noticias). -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="#inicio" aria-label="IUCMA, ir al inicio">
+        <img src="img/logo.png" alt="" width="44" height="44">
+        <span>IUCMA <small>Cintalapa</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menú</button>
+      <nav id="nav" class="nav" aria-label="Principal">
+        <a href="#carreras">Licenciaturas</a>
+        <a href="#noticias">Avisos</a>
+        <a href="#admisiones">Admisiones</a>
+        <a href="#nosotros">Institución</a>
+        <a href="#contacto">Contacto</a>
+        <!-- Botón de tema: alterna claro / oscuro (lógica en js/main.js) -->
+        <button class="theme-btn" id="themeBtn" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ========== PORTADA ==========
+         Presentación institucional. Cambia el lema o el texto libremente. -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker">Plantel Cintalapa, Chiapas</p>
+          <h1>Instituto Universitario del Centro México Americano</h1>
+          <p class="lead">¡Tu futuro, nuestra misión! Educación superior con licenciaturas presenciales, en línea y sabatinas.</p>
+          <div class="actions">
+            <a class="btn" href="#noticias">Ver avisos</a>
+            <a class="btn btn-ghost" href="#carreras">Licenciaturas</a>
+          </div>
+        </div>
+        <img class="hero-logo" src="img/logo.png" alt="Escudo del IUCMA" width="300" height="300">
+      </div>
+    </section>
+
+    <!-- ========== AVISOS Y NOTICIAS (carrusel) ==========
+         NO se edita aquí. Los avisos se administran en /admin (ver README)
+         y se guardan en data/noticias.json. Se muestran 3 a la vez y rotan solos. -->
+    <section id="noticias">
+      <div class="wrap">
+        <h2>Avisos y noticias</h2>
+        <div class="carousel" id="carousel" aria-roledescription="carrusel" aria-label="Avisos y noticias">
+          <div class="carousel-track" id="track" aria-live="off"></div>
+          <div class="carousel-ctrl" id="ctrl" hidden>
+            <button class="ctl" id="prev" aria-label="Aviso anterior">‹</button>
+            <div class="dots" id="dots"></div>
+            <button class="ctl" id="next" aria-label="Aviso siguiente">›</button>
+            <button class="ctl ctl-text" id="pause" aria-pressed="false">Pausar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ventana que muestra el aviso completo al pulsar "Leer más" -->
+    <dialog id="newsDialog" class="news-dialog" aria-labelledby="dlgTitle">
+      <img id="dlgImg" alt="" hidden>
+      <p class="news-date" id="dlgDate"></p>
+      <h3 id="dlgTitle"></h3>
+      <p id="dlgText" class="dlg-text"></p>
+      <button class="btn" id="dlgClose" type="button">Cerrar</button>
+    </dialog>
+
+    <!-- ========== LICENCIATURAS ==========
+         Una <article class="card"> por carrera. Copia y pega para agregar otra.
+         Completa duración/modalidad cuando la dirección los confirme. -->
+    <section id="carreras" class="alt">
+      <div class="wrap">
+        <h2>Oferta educativa</h2>
+        <p class="section-intro">Licenciaturas cuatrimestrales. Algunas opciones tienen modalidad sabatina o en línea.</p>
+        <div class="grid">
+          <article class="card"><h3>Enfermería</h3><p>Modalidad sabatina disponible. Duración: por confirmar.</p></article>
+          <article class="card"><h3>Pedagogía</h3><p>Presencial y en línea. Duración: por confirmar.</p></article>
+          <article class="card"><h3>Psicología</h3><p>Presencial y en línea. Duración: por confirmar.</p></article>
+          <article class="card"><h3>Derecho</h3><p>Presencial y en línea. Duración: por confirmar.</p></article>
+          <article class="card"><h3>Ingeniería Civil</h3><p>Presencial. Duración: por confirmar.</p></article>
+          <article class="card"><h3>Ingeniería en Sistemas</h3><p>Presencial y en línea. Duración: por confirmar.</p></article>
+          <article class="card"><h3>Educación Artística</h3><p>Presencial y en línea. Duración: por confirmar.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ADMISIONES ==========
+         Bloque informativo breve. Completa requisitos cuando la dirección los confirme. -->
+    <section id="admisiones">
+      <div class="wrap about">
+        <h2>Admisiones</h2>
+        <p>Para conocer requisitos, fechas, costos y promociones vigentes, comunícate con el plantel por teléfono, WhatsApp o visítanos en el horario de atención.</p>
+        <p><a class="btn" href="#contacto">Solicitar informes</a></p>
+      </div>
+    </section>
+
+    <!-- ========== LA INSTITUCIÓN ==========
+         Texto institucional. Reemplaza los "por confirmar" con los textos oficiales. -->
+    <section id="nosotros" class="alt">
+      <div class="wrap about">
+        <h2>La institución</h2>
+        <p>El Instituto Universitario del Centro México Americano (IUCMA), plantel Cintalapa, es una institución de educación superior en Cintalapa, Chiapas. Clave de centro de trabajo: 07PSU0291L.</p>
+        <h3>Misión</h3><p>Por confirmar con la dirección.</p>
+        <h3>Visión</h3><p>Por confirmar con la dirección.</p>
+        <h3>Valores</h3><p>Por confirmar con la dirección.</p>
+      </div>
+    </section>
+
+    <!-- ========== CONTACTO ==========
+         Izquierda: datos. Derecha: formulario que envía el mensaje por WhatsApp. -->
+    <section id="contacto">
+      <div class="wrap contact">
+        <div>
+          <h2>Contacto</h2>
+          <dl>
+            <dt>Dirección</dt><dd>Calle 1a. Poniente esq. 8a. Sur, Barrio Guadalupe, Cintalapa, Chiapas</dd>
+            <dt>Teléfono</dt><dd><a href="tel:+529681255163">968 125 5163</a></dd>
+            <dt>Horario</dt><dd>Lunes a sábado, 8:00 a 15:00<br>Domingo, 8:00 a 12:00</dd>
+            <dt>Redes</dt><dd>
+              <a href="https://www.facebook.com/iucmacintalapa/" target="_blank" rel="noopener">Facebook</a> ·
+              <a href="https://www.instagram.com/iucmacintalapa/" target="_blank" rel="noopener">Instagram</a>
+            </dd>
+          </dl>
+        </div>
+
+        <!-- Formulario: validación y envío en js/main.js -->
+        <form id="contactForm" novalidate>
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+          <label for="interes">Licenciatura de interés</label>
+          <select id="interes" name="interes">
+            <option>Enfermería</option><option>Pedagogía</option><option>Psicología</option>
+            <option>Derecho</option><option>Ingeniería Civil</option><option>Ingeniería en Sistemas</option>
+            <option>Educación Artística</option>
+          </select>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+          <button class="btn" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="site-footer">
+    <div class="wrap">© <span id="year">2026</span> IUCMA Cintalapa. Todos los derechos reservados.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
